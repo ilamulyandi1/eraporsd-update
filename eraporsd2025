@@ -1,5 +1,5 @@
 {
-  "version": "2027.3",
-  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd20273.zip",
-  "changelog": "Fitur Kepala Sekolah: menu dan data pengguna khusus Kepala Sekolah (read-only), filter &amp; helper Kepsek agar akun Kepsek tidak bisa mengubah data<br/>Perbaikan halaman Edit Wali Kelas: pindah mapel otomatis saat wali kelas diganti<br/>Penambahan keterangan peran guru (Wali Kelas / Guru Mapel) pada tabel Data Pembelajaran<br/>Penambahan submenu Leger PTS dan kolom Peringkat pada leger rapor &amp; leger PTS<br/>Pembatasan menu Transkrip &amp; Ijazah hanya untuk wali kelas akhir<br/>Perbaikan halaman Visualisasi Data agar jumlah siswa, rata-rata nilai dan data kelas tampil<br/>Perbaikan logout yang sebelumnya menampilkan halaman error"
+  "version": "2027.4",
+  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd20274.zip",
+  "changelog": "Fitur Kepala Sekolah: menu dan data pengguna khusus Kepala Sekolah (read-only), filter &amp; helper Kepsek agar akun Kepsek tidak bisa mengubah data<br/>Perbaikan halaman Edit Wali Kelas: pindah mapel otomatis saat wali kelas diganti<br/>Penambahan keterangan peran guru (Wali Kelas / Guru Mapel) pada tabel Data Pembelajaran<br/>Penambahan submenu Leger PTS dan kolom Peringkat pada leger rapor &amp; leger PTS<br/>Pembatasan menu Transkrip &amp; Ijazah hanya untuk wali kelas akhir<br/>Perbaikan halaman Visualisasi Data agar jumlah siswa, rata-rata nilai dan data kelas tampil<br/>Perbaikan logout yang sebelumnya menampilkan halaman error<br/>Penghilangan tulisan Info Selengkapnya / tautan blog pada halaman Update Aplikasi"
 }
