@@ -1,5 +1,5 @@
 {
-  "version": "2027.4",
-  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd20274.zip",
-  "changelog": "Fitur Kepala Sekolah: menu dan data pengguna khusus Kepala Sekolah (read-only), filter &amp; helper Kepsek agar akun Kepsek tidak bisa mengubah data<br/>Perbaikan halaman Edit Wali Kelas: pindah mapel otomatis saat wali kelas diganti<br/>Penambahan keterangan peran guru (Wali Kelas / Guru Mapel) pada tabel Data Pembelajaran<br/>Penambahan submenu Leger PTS dan kolom Peringkat pada leger rapor &amp; leger PTS<br/>Pembatasan menu Transkrip &amp; Ijazah hanya untuk wali kelas akhir<br/>Perbaikan halaman Visualisasi Data agar jumlah siswa, rata-rata nilai dan data kelas tampil<br/>Perbaikan logout yang sebelumnya menampilkan halaman error<br/>Penghilangan tulisan Info Selengkapnya / tautan blog pada halaman Update Aplikasi"
+  "version": "2027.5",
+  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd20275.zip",
+  "changelog": "Perbaikan 4 file yang rusak akibat decompiler ionCube: Out_master.php (kirim data Dapodik kini membaca JSON kiriman dan memakai semester yang benar, session istes tidak lagi dilewati), Guru.php (ekspor Excel profil lulusan, kolom awal dimensi tidak lagi kosong), Kokurikuler.php dan Ref_projek_p5.php (hapus semua kelompok tidak lagi gagal)<br/>Perbaikan health.php: kini membaca nama database dan kredensial dari file .encapp milik instalasi masing-masing, sehingga setiap sekolah melapor atas database-nya sendiri<br/>Perbaikan paket rilis: tidak lagi menyertakan data sekolah (foto, ttd, sertifikat, file panduan) maupun file kredensial .encapp, dan tidak lagi menduplikasi version.json"
 }
