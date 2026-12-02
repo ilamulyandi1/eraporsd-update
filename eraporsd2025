@@ -1,5 +1,5 @@
 {
-  "version": "2027.7",
-  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd20277.zip",
-  "changelog": "Perbaikan penyimpanan nilai rapor dan deskripsi yang gagal dengan HTTP 500 (folder writable/logs/guru tidak pernah dibuat oleh installer, sehingga penulisan log guru menjatuhkan proses penyimpanan di tengah jalan)<br/>Log aktivitas guru kini ditulis lewat helper erapor_log_guru() yang otomatis membuat folder log dan tidak pernah menggagalkan penyimpanan nilai, termasuk pada import nilai dan input nilai DPL<br/>Paket rilis menyertakan app/Helpers/log_helper.php"
+  "version": "2027.8",
+  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd20278.zip",
+  "changelog": "Fitur baru: menu Referensi > Kelola Siswa Kelas - admin dapat menambah siswa dari luar kelas ke kelas, memindahkan siswa ke kelas lain, mengeluarkan dan mengembalikan siswa ke kelas, serta memindahkan seluruh anggota kelas sekaligus. Nilai rapor siswa tetap tertaut saat pindah kelas<br/>Perbaikan halaman Kelola Siswa Kelas yang gagal HTTP 500 di sekolah yang belum memiliki kolom tabel_anggotakelas.status_anggota<br/>Migrasi skema otomatis: kolom status_anggota ditambah sendiri saat aplikasi dibuka atau setelah Update Aplikasi, sehingga sekolah yang memakai paket lama tidak perlu tindakan manual<br/>Pembaruan Data Pengguna: hanya akun aktif yang ditampilkan, tersedia tombol hapus akun tidak aktif<br/>Paket rilis menyertakan app/Helpers/Db_migration_helper.php dan seluruh file fitur Kelola Siswa Kelas"
 }
