@@ -1,5 +1,5 @@
 {
-  "version": "2027.6",
-  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd20276.zip",
-  "changelog": "Tampilan halaman login diganti ke desain Lampu (view auth/login_lampu.php, lengkap dengan cache-busting aset)<br/>Perbaikan akun Kepala Sekolah: dropdown Kepala Sekolah tidak lagi kosong saat NIP kosong atau berisi '-', dan satu PTK boleh memiliki akun Guru sekaligus akun Kepala Sekolah<br/>Perbaikan halaman login untuk role Kepala Sekolah (read-only) yang sebelumnya ditolak guard akses saat membuka domain secara langsung<br/>Perbaikan email pemulihan administrator: kini adminraporkarangdadap@kemendikdasmen.go.id<br/>Perbaikan pembuatan akun Guru: NIP placeholder '-' tidak lagi menghasilkan userid tidak valid<br/>Paket rilis kini menyertakan seluruh aset halaman login (CSS/JS Lampu, jQuery, sha512, sweetalert) supaya sekolah lain tidak mendapat halaman login rusak setelah update"
+  "version": "2027.7",
+  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd20277.zip",
+  "changelog": "Perbaikan penyimpanan nilai rapor dan deskripsi yang gagal dengan HTTP 500 (folder writable/logs/guru tidak pernah dibuat oleh installer, sehingga penulisan log guru menjatuhkan proses penyimpanan di tengah jalan)<br/>Log aktivitas guru kini ditulis lewat helper erapor_log_guru() yang otomatis membuat folder log dan tidak pernah menggagalkan penyimpanan nilai, termasuk pada import nilai dan input nilai DPL<br/>Paket rilis menyertakan app/Helpers/log_helper.php"
 }
