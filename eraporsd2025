@@ -1,5 +1,5 @@
 {
-  "version": "2027.10",
-  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd202710.zip",
-  "changelog": "Fitur baru: NIS siswa dapat diubah oleh Administrator dari menu Data Siswa > Opsi > Edit. Klik ganda pada kolom NIS untuk membuka isian, lalu klik Simpan. NIS yang sudah dipakai siswa lain akan ditolak, NIS kosong ditolak, dan NIS maksimal 20 karakter<br/>Perbaikan: halaman Edit Data Siswa tidak lagi gagal HTTP 500 untuk siswa yang belum punya baris data pelengkap. Previously error 'invalid input syntax for type uuid' membuat seluruh penyimpanan siswa gagal, termasuk perubahan NIS yang sebenarnya sudah tersimpan<br/>Perbaikan: kolom Anak ke yang dikosongkan tidak lagi menyebabkan error 'invalid input syntax for type numeric'. Isian kosong kini disimpan sebagai kosong, dan isian yang bukan angka ditolak<br/>Perbaikan: kolom NIS pada Data Siswa kini menampilkan nilai yang aman dari karakter khusus, dan tampilan edit untuk Guru/Walas tetap hanya-read"
+  "version": "2027.11",
+  "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd202711.zip",
+  "changelog": "Keamanan: jalur login admin darurat Superadmin kini memakai password baru (hash sha512 tersimpan di source, plaintext tidak ada di paket rilis), bukan lagi password hardcoded lama yang sudah tidak berlaku. Paket ini juga menghapus kemampuan mengubah password akun orang lain tanpa password lama: halaman Lupa Password sekarang mewajibkan Password Lama dan memverifikasinya di server, sehingga akun Admin tidak bisa diambil alih hanya dengan mengetahui username, email, dan nama. Password baru minimal 6 karakter."
 }
