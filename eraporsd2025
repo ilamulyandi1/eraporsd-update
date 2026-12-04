@@ -1,5 +1,5 @@
 {
-    "version": "2027.14",
-    "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd202714.zip",
-    "changelog": "Perbaikan: jalur login admin darurat Superadmin kembali bisa dipakai dari form login. Sebelumnya perbandingan passwordemergency dilakukan dua kali hash (sha512 dari sha512), sehingga password yang benar selalu ditolak dan tidak ada cara masuk ke akun admin cadangan ketika akun utama bermasalah. Password terlalu salah tetap ditolak. Paket ini juga memperbaiki dua masalah keamanan versi sebelumnya: halaman Ubah Password tidak lagi mengirim hash password dan salt akun ke browser, dan endpoint simpan_ubahpassword tidak lagi mempercayai idpenggguna, salt, serta idpass_lama dari browser sehingga pengguna berlevel Guru atau Siswa tidak bisa mengubah password akun Admin mana pun tanpa mengetahui password lama."
+    "version": "2027.15",
+    "download_url": "https://raw.githubusercontent.com/ilamulyandi1/eraporsd-update/main/eraporsd202715.zip",
+    "changelog": "Perbaikan keamanan: akun Superadmin (jalur admin darurat) kini disembunyikan dari tab Administrator di halaman Data Pengguna, dan tidak lagi bisa dihapus, dinonaktifkan, diaktifkan, di-reset status login, maupun di-reset password-nya lewat endpoint Data Pengguna - termasuk crafted POST. Akun admin juga tidak lagi bisa menghapus atau mengubah akunnya sendiri. Username 'superadmin' (huruf besar/kecil) tidak lagi bisa dibuat lewat Tambah Pengguna. Baris Superadmin tetap tersimpan di database dan jalur login darurat tetap berfungsi seperti biasa."
 }
